@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="en">Code Language Detector</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 data-lang-ja="コード言語判定ツール" data-lang-en="Code Language Detector">コード言語判定ツール</h1>
+            <div class="lang-switcher">
+                <button id="lang-ja">日本語</button>
+                <button id="lang-en">English</button>
+            </div>
+        </header>
+        <main>
+            <p data-lang-ja="下のボックスにコードを貼り付けて「判定」ボタンをクリックしてください。" data-lang-en="Paste your code in the box below and click the 'Detect' button.">下のボックスにコードを貼り付けて「判定」ボタンをクリックしてください。</p>
+            <textarea id="code-input" rows="15" placeholder="Enter your code here..."></textarea>
+            <button id="detect-btn" data-lang-ja="判定" data-lang-en="Detect">判定</button>
+            <div id="result-container">
+                <h2 data-lang-ja="判定結果" data-lang-en="Detection Result">判定結果</h2>
+                <p id="result"></p>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://unpkg.com/highlightjs-svelte/dist/svelte.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
